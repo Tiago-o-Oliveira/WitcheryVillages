@@ -1,0 +1,39 @@
+name: inspect
+on: push
+permissions:
+  contents: write
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - name: fetch
+        run: |
+          mkdir -p /tmp/w && cd /tmp/w
+          curl -fsSL -o runic.jar https://cursemaven.com/curse/maven/runic-dungeons-227065/2310826/runic-dungeons-227065-2310826.jar || echo runic-fail
+          git clone --depth 1 https://github.com/GTNewHorizons/Roguelike-Dungeons rl || git clone --depth 1 https://github.com/GTNewHorizons/minecraft-roguelike rl || echo rl-fail
+      - name: analyze
+        run: |
+          cd /tmp/w
+          O=$GITHUB_WORKSPACE/out
+          mkdir -p $O r
+          (cd r && unzip -qo ../runic.jar) || true
+          find r -type f | sort > $O/runic-files.txt
+          cat r/mcmod.info > $O/runic-mcmod.txt 2>/dev/null || true
+          for c in $(find r -name '*.class'); do
+            n=${c#r/}; n=${n%.class}
+            out=$(javap -c -p -cp r "$n" 2>/dev/null | grep -nE 'TileEntityChest|ChestGenHooks|generateChestContents|IWorldGenerator|TickEvent|PopulateChunk|ChunkEvent|WorldEvent|field_150486|field_150447|func_147449_b|func_147465_d|func_70299_a|func_147438_o|func_72921_c|func_147455_a|Chest|chest|Thread|Executor')
+            if [ -n "$out" ]; then echo "=== $n"; echo "$out" | head -120; fi
+          done > $O/runic-grep.txt
+          if [ -d rl ]; then
+            (cd rl && git log -1 --format='%H %s' && find . -name '*.java' | sort) > $O/rl-files.txt
+            grep -rnE 'TileEntityChest|ChestGenHooks|IWorldGenerator|TickEvent|PopulateChunk|Blocks\.chest|trapped_chest|setInventorySlotContents|generateChestContents' rl/src > $O/rl-grep.txt || true
+            for f in $(grep -rlE 'class .*(Chest|Treasure)' rl/src | head -40); do echo "##### $f"; cat "$f"; done > $O/rl-chest-src.txt
+            for f in $(grep -rlE 'IWorldGenerator|TickEvent|PopulateChunk' rl/src | head -10); do echo "##### $f"; cat "$f"; done > $O/rl-gen-src.txt
+          fi
+      - name: commit
+        run: |
+          git config user.name ci; git config user.email ci@example.com
+          git add out && git commit -qm "inspect output" && git push
