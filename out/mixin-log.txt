@@ -1,0 +1,4 @@
+Note: Writing refmap to /home/runner/work/WitcheryVillages/WitcheryVillages/build/tmp/mixins/mixins.lootr.refmap.json
+Note: Writing refmap to /home/runner/work/WitcheryVillages/WitcheryVillages/build/tmp/mixins/mixins.lootr.refmap.json
+Note: Writing refmap to /home/runner/work/WitcheryVillages/WitcheryVillages/build/tmp/mixins/mixins.lootr.refmap.json
+Note: Writing refmap to /home/runner/work/WitcheryVillages/WitcheryVillages/build/tmp/mixins/mixins.lootr.refmap.json
