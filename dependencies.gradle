@@ -1,0 +1,6 @@
+dependencies {
+    // Witchery 1.7.10-0.24.1 (closed source): compiled against, never shipped
+    compileOnly(rfg.deobf("curse.maven:witchery-69673:2234410"))
+    // Village Names 4.4.x for 1.7.10 by AstroTibs (optional at runtime): compiled against, never shipped
+    compileOnly(rfg.deobf("curse.maven:village-names-259230:5886875"))
+}

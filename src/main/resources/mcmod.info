@@ -1,0 +1,16 @@
+[
+{
+  "modid": "${modId}",
+  "name": "${modName}",
+  "description": "Witchery buildings in villages: a herbalist's cottage, a hunter's lodge and a wayside shrine. With Village Names, Witchery's village buildings are rebuilt in each biome's materials.",
+  "version": "${modVersion}",
+  "mcversion": "${minecraftVersion}",
+  "url": "",
+  "authorList": ["Claude (Anthropic)"],
+  "credits": "Witchery by Emoniph. Village Names by AstroTibs. Written by Claude (Anthropic) for Tiago Oliveira's modpack.",
+  "requiredMods": ["witchery"],
+  "dependencies": ["VillageNames"],
+  "dependants": [],
+  "useDependencyInformation": false
+}
+]
