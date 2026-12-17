@@ -17,6 +17,7 @@ jobs:
       - name: analyze
         run: |
           cd /tmp/w
+          set +e
           O=$GITHUB_WORKSPACE/out
           mkdir -p $O r
           (cd r && unzip -qo ../runic.jar) || true
