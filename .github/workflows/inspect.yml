@@ -18,7 +18,7 @@ jobs:
         run: |
           cd /tmp/w
           set +e
-          O=$GITHUB_WORKSPACE/out
+          O=$GITHUB_WORKSPACE/inspect-out
           mkdir -p $O r
           (cd r && unzip -qo ../runic.jar) || true
           find r -type f | sort > $O/runic-files.txt
@@ -37,4 +37,4 @@ jobs:
       - name: commit
         run: |
           git config user.name ci; git config user.email ci@example.com
-          git add out && git commit -qm "inspect output" && git push
+          git add -f inspect-out && git commit -qm "inspect output" && git push
