@@ -1,0 +1,20 @@
+rl/src/main/java/greymerk/roguelike/DungeonGenerator.java:5:import cpw.mods.fml.common.IWorldGenerator;
+rl/src/main/java/greymerk/roguelike/DungeonGenerator.java:10:public class DungeonGenerator implements IWorldGenerator {
+rl/src/main/java/greymerk/roguelike/worldgen/WorldEditor.java:34:        if (currentBlock.getBlock() == Blocks.chest) return false;
+rl/src/main/java/greymerk/roguelike/worldgen/WorldEditor.java:35:        if (currentBlock.getBlock() == Blocks.trapped_chest) return false;
+rl/src/main/java/greymerk/roguelike/worldgen/redstone/Dispenser.java:51:        dispenser.setInventorySlotContents(slot, item);
+rl/src/main/java/greymerk/roguelike/worldgen/redstone/Dropper.java:50:        dropper.setInventorySlotContents(slot, item);
+rl/src/main/java/greymerk/roguelike/worldgen/blocks/Furnace.java:46:        teFurnace.setInventorySlotContents(FUEL_SLOT, fuel);
+rl/src/main/java/greymerk/roguelike/dungeon/Dungeon.java:92:                        + (editor.getStat(Blocks.chest) + editor.getStat(Blocks.trapped_chest))
+rl/src/main/java/greymerk/roguelike/treasure/Treasure.java:132:            if (editor.getBlock(cursor).getBlock() == Blocks.chest) return false;
+rl/src/main/java/greymerk/roguelike/treasure/TreasureChest.java:7:import net.minecraft.tileentity.TileEntityChest;
+rl/src/main/java/greymerk/roguelike/treasure/TreasureChest.java:30:        MetaBlock chestType = new MetaBlock(trapped ? Blocks.trapped_chest : Blocks.chest);
+rl/src/main/java/greymerk/roguelike/treasure/TreasureChest.java:36:        TileEntityChest chest = (TileEntityChest) editor.getTileEntity(pos);
+rl/src/main/java/greymerk/roguelike/treasure/loot/provider/ItemJunk.java:8:import net.minecraftforge.common.ChestGenHooks;
+rl/src/main/java/greymerk/roguelike/treasure/loot/provider/ItemJunk.java:52:                ChestGenHooks hook = rand.nextBoolean() ? ChestGenHooks.getInfo(ChestGenHooks.PYRAMID_JUNGLE_CHEST)
+rl/src/main/java/greymerk/roguelike/treasure/loot/provider/ItemJunk.java:53:                        : ChestGenHooks.getInfo(ChestGenHooks.PYRAMID_DESERT_CHEST);
+rl/src/main/java/greymerk/roguelike/treasure/loot/provider/ItemJunk.java:58:            ChestGenHooks hook = ChestGenHooks.getInfo(ChestGenHooks.DUNGEON_CHEST);
+rl/src/main/java/greymerk/roguelike/treasure/Inventory.java:9:import net.minecraft.tileentity.TileEntityChest;
+rl/src/main/java/greymerk/roguelike/treasure/Inventory.java:13:    private TileEntityChest chest;
+rl/src/main/java/greymerk/roguelike/treasure/Inventory.java:16:    public Inventory(Random rand, TileEntityChest chest) {
+rl/src/main/java/greymerk/roguelike/treasure/Inventory.java:49:            chest.setInventorySlotContents(slot, item);

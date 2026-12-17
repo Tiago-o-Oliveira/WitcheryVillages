@@ -1,0 +1,261 @@
+Compiled from "ChunkProviderDungeon.java"
+public class mrcomputerghost.runicdungeons.dim.ChunkProviderDungeon implements net.minecraft.world.chunk.IChunkProvider {
+  public static int dungeonMaxX;
+Compiled from "WorldChunkManagerDungeon.java"
+public class mrcomputerghost.runicdungeons.dim.WorldChunkManagerDungeon extends net.minecraft.world.biome.WorldChunkManager {
+  private net.minecraft.world.biome.BiomeGenBase biomeGenerator;
+Compiled from "WorldProviderDungeon.java"
+public class mrcomputerghost.runicdungeons.dim.WorldProviderDungeon extends net.minecraft.world.WorldProvider {
+  public mrcomputerghost.runicdungeons.dim.WorldProviderDungeon();
+Compiled from "RenderGuardian.java"
+public class mrcomputerghost.runicdungeons.entity.RenderGuardian extends net.minecraft.client.renderer.entity.RenderLiving {
+  private static final net.minecraft.util.ResourceLocation guardianTextures;
+Compiled from "EntityGuardian.java"
+public class mrcomputerghost.runicdungeons.entity.EntityGuardian extends net.minecraft.entity.monster.EntityGolem {
+  private static final net.minecraft.item.Item[] guardianDrops;
+Compiled from "ModelGuardian.java"
+public class mrcomputerghost.runicdungeons.entity.ModelGuardian extends net.minecraft.client.model.ModelBase {
+  public net.minecraft.client.model.ModelRenderer guardianHead;
+Compiled from "RunicDungeons.java"
+public class mrcomputerghost.runicdungeons.RunicDungeons {
+  public static int dimId;
+Compiled from "BiomeDungeon.java"
+public class mrcomputerghost.runicdungeons.world.BiomeDungeon extends net.minecraft.world.biome.BiomeGenBase {
+  public mrcomputerghost.runicdungeons.world.BiomeDungeon(int);
+Compiled from "GenObsidian.java"
+public class mrcomputerghost.runicdungeons.world.rooms.GenObsidian {
+  public mrcomputerghost.runicdungeons.world.rooms.GenObsidian();
+Compiled from "GenBookshelf.java"
+public class mrcomputerghost.runicdungeons.world.rooms.GenBookshelf {
+  public mrcomputerghost.runicdungeons.world.rooms.GenBookshelf();
+Compiled from "GenStone.java"
+public class mrcomputerghost.runicdungeons.world.rooms.GenStone {
+  public mrcomputerghost.runicdungeons.world.rooms.GenStone();
+Compiled from "GenCobble.java"
+public class mrcomputerghost.runicdungeons.world.rooms.GenCobble {
+  private static java.util.Random rand;
+Compiled from "GenIron.java"
+public class mrcomputerghost.runicdungeons.world.rooms.GenIron {
+  public mrcomputerghost.runicdungeons.world.rooms.GenIron();
+Compiled from "GenOre.java"
+public class mrcomputerghost.runicdungeons.world.rooms.GenOre {
+  public static java.lang.String[] oreNames;
+Compiled from "WorldGenRunicDungeon.java"
+public class mrcomputerghost.runicdungeons.world.WorldGenRunicDungeon {
+  public static int witherBossChance;
+Compiled from "TerribleDungeon.java"
+public class mrcomputerghost.runicdungeons.world.TerribleDungeon implements cpw.mods.fml.common.IWorldGenerator {
+  public mrcomputerghost.runicdungeons.world.TerribleDungeon();
+Compiled from "EnchantmentFireThorns.java"
+public class mrcomputerghost.runicdungeons.ench.EnchantmentFireThorns extends net.minecraft.enchantment.Enchantment {
+  public mrcomputerghost.runicdungeons.ench.EnchantmentFireThorns(int, int, net.minecraft.enchantment.EnumEnchantmentType);
+Compiled from "EnchantmentPoisonThorns.java"
+public class mrcomputerghost.runicdungeons.ench.EnchantmentPoisonThorns extends net.minecraft.enchantment.Enchantment {
+  public mrcomputerghost.runicdungeons.ench.EnchantmentPoisonThorns(int, int, net.minecraft.enchantment.EnumEnchantmentType);
+Compiled from "EnchantmentMagicResist.java"
+public class mrcomputerghost.runicdungeons.ench.EnchantmentMagicResist extends net.minecraft.enchantment.Enchantment {
+  public mrcomputerghost.runicdungeons.ench.EnchantmentMagicResist(int, int, net.minecraft.enchantment.EnumEnchantmentType);
+Compiled from "EnchantHandler.java"
+public class mrcomputerghost.runicdungeons.ench.EnchantHandler {
+  public static net.minecraft.enchantment.Enchantment poisonThorns;
+Compiled from "EnchantmentKnockbackThorns.java"
+public class mrcomputerghost.runicdungeons.ench.EnchantmentKnockbackThorns extends net.minecraft.enchantment.Enchantment {
+  public mrcomputerghost.runicdungeons.ench.EnchantmentKnockbackThorns(int, int, net.minecraft.enchantment.EnumEnchantmentType);
+Compiled from "CreativeTab.java"
+public class mrcomputerghost.runicdungeons.libs.CreativeTab extends net.minecraft.creativetab.CreativeTabs {
+  public mrcomputerghost.runicdungeons.libs.CreativeTab(java.lang.String);
+Compiled from "ModInfo.java"
+public class mrcomputerghost.runicdungeons.libs.ModInfo {
+  public static final java.lang.String MODID;
+Compiled from "ConfigUtils.java"
+public class mrcomputerghost.runicdungeons.utils.ConfigUtils {
+  public mrcomputerghost.runicdungeons.utils.ConfigUtils();
+Compiled from "PortalManager.java"
+public class mrcomputerghost.runicdungeons.utils.PortalManager {
+  public static java.lang.String innerBlockS;
+Compiled from "ConnectedTextureHelper.java"
+public class mrcomputerghost.runicdungeons.utils.ConnectedTextureHelper {
+  private static int[] textureIDs;
+Compiled from "IntegrationManager.java"
+public class mrcomputerghost.runicdungeons.utils.IntegrationManager {
+  public mrcomputerghost.runicdungeons.utils.IntegrationManager();
+Compiled from "NBTUtils.java"
+public class mrcomputerghost.runicdungeons.utils.NBTUtils {
+  public static final java.lang.String MOD_NBT;
+Compiled from "RandomTextureHelper.java"
+public class mrcomputerghost.runicdungeons.utils.RandomTextureHelper {
+  public mrcomputerghost.runicdungeons.utils.RandomTextureHelper();
+Compiled from "ChestGenUtils.java"
+public class mrcomputerghost.runicdungeons.utils.ChestGenUtils {
+  public static java.lang.String[] bookLoot;
+Compiled from "RecipeUtils.java"
+public class mrcomputerghost.runicdungeons.utils.RecipeUtils {
+  public mrcomputerghost.runicdungeons.utils.RecipeUtils();
+Compiled from "ItemMagicChalk.java"
+public class mrcomputerghost.runicdungeons.items.ItemMagicChalk extends net.minecraft.item.Item {
+  public mrcomputerghost.runicdungeons.items.ItemMagicChalk();
+Compiled from "ItemBlockBricks.java"
+public class mrcomputerghost.runicdungeons.items.itemblocks.ItemBlockBricks extends net.minecraft.item.ItemBlock {
+  public mrcomputerghost.runicdungeons.items.itemblocks.ItemBlockBricks(net.minecraft.block.Block);
+Compiled from "ItemBlockDemonicBricks.java"
+public class mrcomputerghost.runicdungeons.items.itemblocks.ItemBlockDemonicBricks extends net.minecraft.item.ItemBlock {
+  public mrcomputerghost.runicdungeons.items.itemblocks.ItemBlockDemonicBricks(net.minecraft.block.Block);
+Compiled from "ItemBlockWitherBricks.java"
+public class mrcomputerghost.runicdungeons.items.itemblocks.ItemBlockWitherBricks extends net.minecraft.item.ItemBlock {
+  public mrcomputerghost.runicdungeons.items.itemblocks.ItemBlockWitherBricks(net.minecraft.block.Block);
+Compiled from "ItemBlockSurvivalBricks.java"
+public class mrcomputerghost.runicdungeons.items.itemblocks.ItemBlockSurvivalBricks extends net.minecraft.item.ItemBlock {
+  public mrcomputerghost.runicdungeons.items.itemblocks.ItemBlockSurvivalBricks(net.minecraft.block.Block);
+Compiled from "ItemBlockSurvivalDemonicBricks.java"
+public class mrcomputerghost.runicdungeons.items.itemblocks.ItemBlockSurvivalDemonicBricks extends net.minecraft.item.ItemBlock {
+  public mrcomputerghost.runicdungeons.items.itemblocks.ItemBlockSurvivalDemonicBricks(net.minecraft.block.Block);
+Compiled from "ItemBlockObsidianBricks.java"
+public class mrcomputerghost.runicdungeons.items.itemblocks.ItemBlockObsidianBricks extends net.minecraft.item.ItemBlock {
+  public mrcomputerghost.runicdungeons.items.itemblocks.ItemBlockObsidianBricks(net.minecraft.block.Block);
+Compiled from "ItemFlyingBelt.java"
+public class mrcomputerghost.runicdungeons.items.ItemFlyingBelt extends net.minecraft.item.Item implements baubles.api.IBauble {
+  public mrcomputerghost.runicdungeons.items.ItemFlyingBelt();
+Compiled from "ItemTrapDisabler.java"
+public class mrcomputerghost.runicdungeons.items.ItemTrapDisabler extends net.minecraft.item.Item {
+  public mrcomputerghost.runicdungeons.items.ItemTrapDisabler();
+Compiled from "ItemRunicSteelSword.java"
+public class mrcomputerghost.runicdungeons.items.ItemRunicSteelSword extends net.minecraft.item.ItemSword implements thaumcraft.api.IRepairableExtended {
+  public mrcomputerghost.runicdungeons.items.ItemRunicSteelSword();
+Compiled from "ItemRunicSteelAxe.java"
+public class mrcomputerghost.runicdungeons.items.ItemRunicSteelAxe extends net.minecraft.item.ItemAxe implements thaumcraft.api.IRepairableExtended {
+  public mrcomputerghost.runicdungeons.items.ItemRunicSteelAxe();
+Compiled from "ItemStacker.java"
+public class mrcomputerghost.runicdungeons.items.ItemStacker extends net.minecraft.item.Item {
+  public mrcomputerghost.runicdungeons.items.ItemStacker();
+Compiled from "RunicItems.java"
+public class mrcomputerghost.runicdungeons.items.RunicItems {
+  public static java.util.ArrayList<net.minecraft.item.Item> items;
+Compiled from "ItemRunicSteelShovel.java"
+public class mrcomputerghost.runicdungeons.items.ItemRunicSteelShovel extends net.minecraft.item.ItemSpade implements thaumcraft.api.IRepairableExtended {
+  public mrcomputerghost.runicdungeons.items.ItemRunicSteelShovel();
+Compiled from "ItemRider.java"
+public class mrcomputerghost.runicdungeons.items.ItemRider extends net.minecraft.item.Item {
+  public mrcomputerghost.runicdungeons.items.ItemRider();
+Compiled from "ItemKey.java"
+public class mrcomputerghost.runicdungeons.items.ItemKey extends net.minecraft.item.Item {
+  public mrcomputerghost.runicdungeons.items.ItemKey();
+Compiled from "ItemCraftingItem.java"
+public class mrcomputerghost.runicdungeons.items.ItemCraftingItem extends net.minecraft.item.Item {
+  public mrcomputerghost.runicdungeons.items.ItemCraftingItem(java.lang.String);
+Compiled from "ItemRunicSteelPickaxe.java"
+public class mrcomputerghost.runicdungeons.items.ItemRunicSteelPickaxe extends net.minecraft.item.ItemPickaxe implements thaumcraft.api.IRepairableExtended {
+  public mrcomputerghost.runicdungeons.items.ItemRunicSteelPickaxe();
+Compiled from "ItemRunicAmulet.java"
+public class mrcomputerghost.runicdungeons.items.ItemRunicAmulet extends net.minecraft.item.Item implements baubles.api.IBauble {
+  private net.minecraft.potion.Potion potion;
+Compiled from "ItemMagicalStaff.java"
+public class mrcomputerghost.runicdungeons.items.ItemMagicalStaff extends net.minecraft.item.Item {
+  public mrcomputerghost.runicdungeons.items.ItemMagicalStaff();
+Compiled from "ItemArrowBelt.java"
+public class mrcomputerghost.runicdungeons.items.ItemArrowBelt extends net.minecraft.item.Item implements baubles.api.IBauble {
+  public mrcomputerghost.runicdungeons.items.ItemArrowBelt();
+Compiled from "RunicEventHandler.java"
+public class mrcomputerghost.runicdungeons.events.RunicEventHandler {
+  public static int strongChance;
+Compiled from "CommandSetDungeonScore.java"
+public class mrcomputerghost.runicdungeons.commands.CommandSetDungeonScore extends net.minecraft.command.CommandBase {
+  public mrcomputerghost.runicdungeons.commands.CommandSetDungeonScore();
+Compiled from "CommandGetDungeonScore.java"
+public class mrcomputerghost.runicdungeons.commands.CommandGetDungeonScore extends net.minecraft.command.CommandBase {
+  public mrcomputerghost.runicdungeons.commands.CommandGetDungeonScore();
+Compiled from "BlockCrafting.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockCrafting extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public mrcomputerghost.runicdungeons.blocks.BlockCrafting(net.minecraft.block.material.Material, java.lang.String);
+Compiled from "BlockLamp.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockLamp extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public static boolean useAltLampTexture;
+Compiled from "BlockWitherBricks.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockWitherBricks extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public static int meta;
+Compiled from "BlockPuzzleCube.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockPuzzleCube extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public mrcomputerghost.runicdungeons.blocks.BlockPuzzleCube();
+Compiled from "BlockSmallCircle.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockSmallCircle extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public mrcomputerghost.runicdungeons.blocks.BlockSmallCircle();
+Compiled from "BlockCompressedObsidian.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockCompressedObsidian extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public mrcomputerghost.runicdungeons.blocks.BlockCompressedObsidian();
+Compiled from "BlockWitherGlass.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockWitherGlass extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public static final int iconNum;
+Compiled from "BlockBricks.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockBricks extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public static int meta;
+Compiled from "BlockRunicPillar.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockRunicPillar extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public static java.lang.String[] icons;
+Compiled from "BlockObsidianGlass.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockObsidianGlass extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public static final int iconNum;
+Compiled from "BlockRottingLadder.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockRottingLadder extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public mrcomputerghost.runicdungeons.blocks.BlockRottingLadder();
+Compiled from "BlockSurvivalDemonicBricks.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockSurvivalDemonicBricks extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public static int meta;
+Compiled from "BlockSurvivalLamp.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockSurvivalLamp extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public mrcomputerghost.runicdungeons.blocks.BlockSurvivalLamp();
+Compiled from "BlockSurvivalBricks.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockSurvivalBricks extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public static int meta;
+Compiled from "BlockSpikeTrap.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockSpikeTrap extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public static java.util.List<net.minecraft.item.Item> boots;
+Compiled from "BlockAncientBookshelf.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockAncientBookshelf extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  private net.minecraft.util.IIcon top;
+Compiled from "BlockRunicCircle.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockRunicCircle extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public mrcomputerghost.runicdungeons.blocks.BlockRunicCircle();
+Compiled from "RunicBlocks.java"
+public class mrcomputerghost.runicdungeons.blocks.RunicBlocks {
+  public static java.util.ArrayList<net.minecraft.block.Block> blocks;
+Compiled from "BlockSurvivalRunicPillar.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockSurvivalRunicPillar extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public net.minecraft.util.IIcon[] icon;
+Compiled from "BlockLargeCircle.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockLargeCircle extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public mrcomputerghost.runicdungeons.blocks.BlockLargeCircle();
+Compiled from "BlockRunicGlass.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockRunicGlass extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public static final int iconNum;
+Compiled from "BlockRunicBase.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockRunicBase extends net.minecraft.block.Block {
+  public mrcomputerghost.runicdungeons.blocks.BlockRunicBase(net.minecraft.block.material.Material);
+Compiled from "BlockObsidianBricks.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockObsidianBricks extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public static int meta;
+Compiled from "BlockRunicSpawner.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockRunicSpawner extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  private net.minecraft.util.IIcon a;
+Compiled from "BlockRottingSlab.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockRottingSlab extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public mrcomputerghost.runicdungeons.blocks.BlockRottingSlab();
+Compiled from "BlockRunicPortal.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockRunicPortal extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public mrcomputerghost.runicdungeons.blocks.BlockRunicPortal();
+Compiled from "BlockChaoticSand.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockChaoticSand extends net.minecraft.block.BlockFalling {
+  public mrcomputerghost.runicdungeons.blocks.BlockChaoticSand();
+Compiled from "BlockKeystone.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockKeystone extends net.minecraft.block.Block {
+  public static java.lang.String keystoneTexture;
+Compiled from "BlockDemonicBricks.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockDemonicBricks extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public static int meta;
+Compiled from "BlockCorridorKeystone.java"
+public class mrcomputerghost.runicdungeons.blocks.BlockCorridorKeystone extends mrcomputerghost.runicdungeons.blocks.BlockRunicBase {
+  public mrcomputerghost.runicdungeons.blocks.BlockCorridorKeystone();
+Compiled from "CommonProxy.java"
+public class mrcomputerghost.runicdungeons.proxy.CommonProxy {
+  public mrcomputerghost.runicdungeons.proxy.CommonProxy();
+Compiled from "ClientProxy.java"
+public class mrcomputerghost.runicdungeons.proxy.ClientProxy extends mrcomputerghost.runicdungeons.proxy.CommonProxy {
+  public mrcomputerghost.runicdungeons.proxy.ClientProxy();
