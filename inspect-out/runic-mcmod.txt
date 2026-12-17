@@ -1,0 +1,16 @@
+[
+{
+  "modid": "runicdungeons",
+  "name": "Runic Dungeons",
+  "description": "Simple dungeon dimension mod.",
+  "version": "1.1.7b",
+  "mcversion": "1.7.10",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["MrComputerGhost"],
+  "credits": "MrComputerGhost",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
