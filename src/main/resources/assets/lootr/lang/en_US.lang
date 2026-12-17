@@ -1,0 +1,15 @@
+tile.lootr_chest.name=Loot Chest
+tile.lootr_trapped_chest.name=Trapped Loot Chest
+container.lootr.chest=Loot Chest
+itemGroup.lootr=Lootr
+lootr.message.should_sneak=Breaking the chest will delete your unique loot and all items in the chest! In order to break, you must sneak while doing so.
+lootr.message.should_sneak2=As loot is %s, only break if really needed.
+lootr.message.should_sneak3=per-player per-chest
+lootr.message.cannot_break=Loot containers cannot be broken.
+lootr.message.cannot_break_sneak=Loot containers can only be broken while sneaking in creative mode.
+lootr.commands.usage=/lootr chest [category] | trapped [category] | clear <player|uuid> | categories | info
+lootr.commands.create=Created a Lootr chest at [%s, %s, %s] using loot category '%s'.
+lootr.commands.cleared=Cleared %s Lootr inventories for %s.
+lootr.commands.categories=Loot categories: %s
+lootr.commands.info.none=Look at a Lootr chest to see its info.
+lootr.commands.info=Lootr chest: id %s, source %s, opened by %s player(s).

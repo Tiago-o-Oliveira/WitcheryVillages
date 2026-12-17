@@ -1,0 +1,21 @@
+{
+	"modListVersion": 2,
+	"modList": [{
+		"modid": "${modId}",
+		"name": "${modName}",
+		"description": "Per-player loot chests: every player gets their own loot from world-generated chests. Unofficial 1.7.10 backport of Lootr by noobanidus.",
+		"version": "${modVersion}",
+		"mcversion": "${minecraftVersion}",
+		"url": "https://github.com/LootrMinecraft/Lootr",
+		"updateUrl": "",
+		"authorList": ["noobanidus (original)", "1.7.10 backport"],
+		"credits": "Original Lootr by noobanidus and contributors, MIT licensed.",
+		"logoFile": "",
+		"screenshots": [],
+		"parent": "",
+		"requiredMods": [],
+		"dependencies": [],
+		"dependants": [],
+		"useDependencyInformation": false
+	}]
+}

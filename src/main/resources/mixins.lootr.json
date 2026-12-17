@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "noobanidus.mods.lootr.mixins",
+  "refmap": "mixins.lootr.refmap.json",
+  "target": "@env(DEFAULT)",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "MixinChestGenHooks",
+    "MixinChunkProviderServer",
+    "MixinWeightedRandomChestContent",
+    "MixinWorld"
+  ],
+  "client": [],
+  "server": []
+}
