@@ -28,7 +28,12 @@ jobs:
             out=$(javap -c -p -cp r "$n" 2>/dev/null | grep -nE 'TileEntityChest|ChestGenHooks|generateChestContents|IWorldGenerator|TickEvent|PopulateChunk|ChunkEvent|WorldEvent|field_150486|field_150447|func_147449_b|func_147465_d|func_70299_a|func_147438_o|func_72921_c|func_147455_a|Chest|chest|Thread|Executor')
             if [ -n "$out" ]; then echo "=== $n"; echo "$out" | head -120; fi
           done > $O/runic-grep.txt
+          for n in mrcomputerghost/runicdungeons/world/WorldGenRunicDungeon mrcomputerghost/runicdungeons/world/TerribleDungeon mrcomputerghost/runicdungeons/world/rooms/GenBookshelf mrcomputerghost/runicdungeons/world/rooms/GenIron; do echo "######## $n"; javap -c -p -cp r $n; done > $O/runic-full.txt
+          for c in $(find r/mrcomputerghost -name '*.class'); do n=${c#r/}; n=${n%.class}; javap -p -cp r $n | head -3; done > $O/runic-classes.txt
+          javap -c -p -cp r mrcomputerghost/runicdungeons/RunicDungeons | grep -nE 'registerWorldGenerator|DimensionManager|registerProviderType|WorldProvider|new ' > $O/runic-main.txt
+          javap -c -p -cp r mrcomputerghost/runicdungeons/events/RunicEventHandler > $O/runic-events.txt
           if [ -d rl ]; then
+            cat rl/src/main/java/greymerk/roguelike/worldgen/WorldEditor.java rl/src/main/java/greymerk/roguelike/worldgen/MetaBlock.java > $O/rl-editor.txt
             (cd rl && git log -1 --format='%H %s' && find . -name '*.java' | sort) > $O/rl-files.txt
             grep -rnE 'TileEntityChest|ChestGenHooks|IWorldGenerator|TickEvent|PopulateChunk|Blocks\.chest|trapped_chest|setInventorySlotContents|generateChestContents' rl/src > $O/rl-grep.txt || true
             for f in $(grep -rlE 'class .*(Chest|Treasure)' rl/src | head -40); do echo "##### $f"; cat "$f"; done > $O/rl-chest-src.txt
